@@ -1,4 +1,4 @@
-const CACHE = "liam-public-v4";
+const CACHE = "liam-public-v5";
 const fallback = "/offline.html";
 const shell = new Request(new URL("/", self.location.origin), {credentials:"omit"});
 self.addEventListener("install", event => event.waitUntil((async () => {
@@ -24,7 +24,7 @@ self.addEventListener("fetch", event => {
 });
 self.addEventListener("push", event => {
   const data = event.data?.json() || {};
-  event.waitUntil(self.registration.showNotification(data.title || "LIAM FARM", {body:data.body,icon:"/icons/192.png",tag:data.tag,data:{url:data.url}}));
+  event.waitUntil(self.registration.showNotification(data.title || "BANUATANI", {body:data.body,icon:"/icons/192.png",tag:data.tag,data:{url:data.url}}));
 });
 self.addEventListener("notificationclick", event => {
   event.notification.close();
