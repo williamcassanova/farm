@@ -1,4 +1,5 @@
 "use client";
+import { AboutFarm } from "./branding";
 import {
   useCallback,
   useEffect,
@@ -153,6 +154,7 @@ export default function Home() {
       | "auth"
       | "push"
       | "install"
+      | "about"
       | "farm"
       | "profile"
       | "delete"
@@ -889,7 +891,7 @@ export default function Home() {
       <aside className="sidebar">
         <button className="brand" onClick={() => go("beranda")}>
           <span className="brand-mark">
-            <Sprout size={23} />
+            <img src="/icons/brand.svg" alt="" width={41} height={41} />
           </span>
           <span>
             <b>LIAM FARM</b>
@@ -969,7 +971,7 @@ export default function Home() {
               aria-label="Buka menu navigasi"
               onClick={() => setModal("navigation")}
             >
-              <Menu size={21} /> LIAM FARM
+              <Menu size={21} /> <img src="/icons/brand.svg" alt="" width={28} height={28} /> LIAM FARM
             </button>
             <span>Ruang kerja</span>
             <ChevronRight size={14} />
@@ -1308,6 +1310,7 @@ export default function Home() {
               </section>
               <section className="panel padded settings">
                 <h3>Pengaturan aplikasi</h3>
+                <button className="outline" onClick={() => setModal("about")}>Tentang LIAM FARM</button>
                 <div className="module-grid">
                   <button
                     className="outline"
@@ -1883,7 +1886,7 @@ export default function Home() {
           )}
           <footer>
             <span>
-              <Sprout size={15} /> LIAM FARM
+              <button className="lf-credit" onClick={() => setModal("about")}>LIAM FARM · Jimi Saputra</button>
             </span>
             <span>Asia/Makassar · WITA</span>
           </footer>
@@ -1905,6 +1908,7 @@ export default function Home() {
           </button>
         ))}
       </nav>
+      {modal === "about" && <Modal title="Tentang aplikasi" close={() => setModal(null)}><AboutFarm /></Modal>}
       {modal === "navigation" && (
         <Modal title="Navigasi LIAM FARM" close={() => setModal(null)}>
           <nav className="navigation-drawer">

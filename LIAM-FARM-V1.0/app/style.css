@@ -1305,3 +1305,10 @@ fieldset.editor legend {
   text-align: left;
   align-content: start;
 }
+
+/* LIAM FARM V1.1 branding */
+.lf-splash{position:fixed;inset:0;z-index:9999;background:#141a16;color:#f0f4ed;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;animation:lf-exit .3s 1.7s both;pointer-events:none;text-align:center;padding:24px}
+.lf-splash img{animation:lf-grow .65s ease-out both}.lf-splash strong{font-size:30px;letter-spacing:.12em}.lf-splash p{color:#b7c9ba;margin:0}.lf-splash small{position:absolute;bottom:calc(32px + env(safe-area-inset-bottom));color:#a2baa7}.lf-progress{height:3px;width:112px;background:#304237;border-radius:9px;overflow:hidden}.lf-progress i{display:block;height:100%;background:#b7db9d;transform-origin:left;animation:lf-load 1.7s linear both}
+@keyframes lf-grow{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}@keyframes lf-load{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes lf-exit{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.lf-splash img,.lf-progress i{animation:none}.lf-splash{animation:none}}
+.lf-about{line-height:1.65}.lf-about h2{margin:8px 0 0}.lf-about p{margin:14px 0}.lf-about small{display:block;color:var(--muted)}.lf-about hr{border:0;border-top:1px solid var(--border);margin:20px 0}.lf-developer{display:flex;align-items:center;gap:14px;margin:12px 0}.lf-developer img,.lf-initials{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}.lf-initials{display:grid;place-items:center;background:#253e30;color:#b7db9d;font-weight:700;font-size:24px}.lf-credit{background:none;border:0;color:inherit;text-align:left;padding:0;font-weight:700}.mobile-brand img{flex:none;border-radius:7px}
