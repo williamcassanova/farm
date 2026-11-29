@@ -894,7 +894,7 @@ export default function Home() {
             <img src="/icons/brand.svg" alt="" width={41} height={41} />
           </span>
           <span>
-            <b>LIAM FARM</b>
+            <b>BANUATANI</b>
             <small>RUANG KERJA TANI</small>
           </span>
         </button>
@@ -942,7 +942,7 @@ export default function Home() {
           </span>
           <span>
             <b>{name || "Akun Saya"}</b>
-            <small>{user ? "Akun LIAM FARM" : "Belum masuk"}</small>
+            <small>{user ? "Akun BANUATANI" : "Belum masuk"}</small>
           </span>
           <button
             className="icon"
@@ -971,7 +971,7 @@ export default function Home() {
               aria-label="Buka menu navigasi"
               onClick={() => setModal("navigation")}
             >
-              <Menu size={21} /> <img src="/icons/brand.svg" alt="" width={28} height={28} /> LIAM FARM
+              <Menu size={21} /> <img src="/icons/brand.svg" alt="" width={28} height={28} /> BANUATANI
             </button>
             <span>Ruang kerja</span>
             <ChevronRight size={14} />
@@ -1107,7 +1107,7 @@ export default function Home() {
                   <h2>
                     {name
                       ? `Selamat datang, ${name}!`
-                      : "Selamat datang di LIAM FARM!"}
+                      : "Selamat datang di BANUATANI!"}
                   </h2>
                   <p>
                     Kelola lahan, rencanakan musim tanam, dan pantau hasil kebun
@@ -1310,7 +1310,7 @@ export default function Home() {
               </section>
               <section className="panel padded settings">
                 <h3>Pengaturan aplikasi</h3>
-                <button className="outline" onClick={() => setModal("about")}>Tentang LIAM FARM</button>
+                <button className="outline" onClick={() => setModal("about")}>Tentang BANUATANI</button>
                 <div className="module-grid">
                   <button
                     className="outline"
@@ -1886,7 +1886,7 @@ export default function Home() {
           )}
           <footer>
             <span>
-              <button className="lf-credit" onClick={() => setModal("about")}>LIAM FARM · Jimi Saputra</button>
+              <button className="lf-credit" onClick={() => setModal("about")}>BANUATANI · Jimi Saputra</button>
             </span>
             <span>Asia/Makassar · WITA</span>
           </footer>
@@ -1910,7 +1910,7 @@ export default function Home() {
       </nav>
       {modal === "about" && <Modal title="Tentang aplikasi" close={() => setModal(null)}><AboutFarm /></Modal>}
       {modal === "navigation" && (
-        <Modal title="Navigasi LIAM FARM" close={() => setModal(null)}>
+        <Modal title="Navigasi BANUATANI" close={() => setModal(null)}>
           <nav className="navigation-drawer">
             {[
               ...nav,
@@ -2003,7 +2003,7 @@ export default function Home() {
                 ? "Atur ulang kata sandi"
                 : mode === "update"
                   ? "Kata sandi baru"
-                  : "Masuk ke LIAM FARM"
+                  : "Masuk ke BANUATANI"
           }
           close={() => setModal(null)}
         >
@@ -2215,7 +2215,7 @@ export default function Home() {
       {modal === "push" && (
         <Modal title="Notifikasi perangkat" close={() => setModal(null)}>
           <p>
-            Untuk iOS 16.4+, buka LIAM FARM dari Layar Utama sebelum
+            Untuk iOS 16.4+, buka BANUATANI dari Layar Utama sebelum
             mengaktifkan notifikasi. Pengaturan perangkat, koneksi, dan layanan
             push dapat memengaruhi waktu pengiriman.
           </p>
@@ -2251,10 +2251,10 @@ export default function Home() {
         </Modal>
       )}
       {modal === "install" && (
-        <Modal title="Instal LIAM FARM" close={() => setModal(null)}>
+        <Modal title="Instal BANUATANI" close={() => setModal(null)}>
           <p>
             <b>iPhone dan iPad</b> · Buka Safari, ketuk Bagikan, pilih Tambahkan
-            ke Layar Utama, lalu buka LIAM FARM dari ikon baru.
+            ke Layar Utama, lalu buka BANUATANI dari ikon baru.
           </p>
           <p>
             <b>Android</b> · Buka menu Chrome dan pilih Instal aplikasi atau
@@ -2262,7 +2262,7 @@ export default function Home() {
           </p>
           <p>
             <b>Komputer</b> · Di Chrome atau Edge, buka menu peramban dan pilih
-            untuk menginstal LIAM FARM, atau gunakan ikon instal pada bilah
+            untuk menginstal BANUATANI, atau gunakan ikon instal pada bilah
             alamat.
           </p>
           <p>
@@ -2603,7 +2603,7 @@ async function exportAccount(status: (msg: string) => void) {
       data[name] = rows;
     }
     download(
-      "liam-farm-data.json",
+      "banuatani-data.json",
       JSON.stringify(data, null, 2),
       "application/json",
     );

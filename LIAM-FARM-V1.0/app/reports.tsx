@@ -64,7 +64,7 @@ export default function Reports({
         }
       }
       const kind = String(form.get("format")),
-        filename = `laporan-liam-farm.${kind}`;
+        filename = `laporan-banuatani.${kind}`;
       const blob =
         kind === "pdf"
           ? await pdf(`Laporan keuangan · ${name}`, rows)

@@ -224,7 +224,7 @@ export default function Agro({
             </strong>
             <button
               className="outline"
-              onClick={() => download("hasil-liam-farm.txt", String(result))}
+              onClick={() => download("hasil-banuatani.txt", String(result))}
             >
               <Download size={16} /> Ekspor hasil
             </button>

@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./style.css";
 import { Splash } from "./branding";
 export const metadata: Metadata = {
-  title: "LIAM FARM | Manajemen Pertanian",
+  title: "BANUATANI | Manajemen Pertanian",
   description: "Kelola kebun, aktivitas, dan keuangan pertanian Anda.",
-  appleWebApp: { capable: true, title: "LIAM FARM" },
+  appleWebApp: { capable: true, title: "BANUATANI" },
   authors: [{ name: "Jimi Saputra" }],
   icons: { icon: "/icons/brand.svg", apple: "/icons/apple.png" },
 };

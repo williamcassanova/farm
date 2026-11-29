@@ -118,7 +118,7 @@ export default function FarmMap({
       const url = URL.createObjectURL(blob),
         link = document.createElement("a");
       link.href = url;
-      link.download = "peta-liam-farm.png";
+      link.download = "peta-banuatani.png";
       link.click();
       setTimeout(() => URL.revokeObjectURL(url), 1500);
     });
