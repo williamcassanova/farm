@@ -78,7 +78,7 @@ export function AboutFarm() {
       <div className="lf-developer">
         {photo ? (
           <img
-            src="/icons/developer.jpeg"
+            src="/public/icons/developer.jpeg"
             alt="Jimi Saputra"
             width={72}
             height={72}
