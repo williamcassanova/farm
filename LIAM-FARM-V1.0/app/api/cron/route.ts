@@ -50,7 +50,7 @@ export async function POST(request: NextRequest) {
             let outcome = "delivered";
             try {
               await sendPush(job, {
-                title: "Pengingat LIAM FARM",
+                title: "Pengingat BANUATANI",
                 body: job.title,
                 url: `/?view=schedules&occurrence=${job.occurrence_id}`,
                 tag: job.job_id,
