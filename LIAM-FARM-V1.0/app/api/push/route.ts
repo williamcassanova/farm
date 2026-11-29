@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
       );
     try {
       await sendPush(data, {
-        title: "LIAM FARM",
+        title: "BANUATANI",
         body: "Notifikasi uji perangkat Anda.",
         url: "/?view=schedules",
       });
