@@ -1,4 +1,4 @@
-const CACHE = "liam-public-v3";
+const CACHE = "liam-public-v4";
 const fallback = "/offline.html";
 const shell = new Request(new URL("/", self.location.origin), {credentials:"omit"});
 self.addEventListener("install", event => event.waitUntil((async () => {
@@ -8,7 +8,7 @@ self.addEventListener("install", event => event.waitUntil((async () => {
   if (!response.ok) return;
   const html = await response.clone().text();
   const paths = [...new Set([...html.matchAll(/(?:src|href)="(\/_next\/static\/[^"]+\.(?:js|css))"/g)].map(match => match[1]))];
-  await cache.addAll([...paths, "/icons/192.png"].map(path => new Request(new URL(path, self.location.origin), {credentials:"omit"})));
+  await cache.addAll([...paths, "/icons/192.png", "/icons/brand.svg"].map(path => new Request(new URL(path, self.location.origin), {credentials:"omit"})));
   await cache.put(shell, response);
 })()));
 self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith("liam-public-") && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
